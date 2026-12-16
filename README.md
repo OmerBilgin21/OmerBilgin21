@@ -1,5 +1,5 @@
 ### Hi there 👋 
-I'm a Full stack developer.
+I'm a software engineer.
 
 📫 How to reach me: oemerbilgin@proton.me or [my LinkedIn](https://www.linkedin.com/in/omerbilgin21/)
 
