@@ -1,10 +1,7 @@
 ### Hi there 👋 
 I'm a Full stack developer.
 
-I'm currently looking for ideas to create a useful plugin for Neovim or a useful CLI tool idea.  
-If you have an idea but don't have the time to develop it, feel free to reach out to me.
-
- * 📫 How to reach me: oemerbilgin@proton.me or [my LinkedIn](https://www.linkedin.com/in/omerbilgin21/)
+📫 How to reach me: oemerbilgin@proton.me or [my LinkedIn](https://www.linkedin.com/in/omerbilgin21/)
 
 <!--
 **OmerBilgin21/OmerBilgin21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
